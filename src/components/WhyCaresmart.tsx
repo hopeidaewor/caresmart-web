@@ -90,7 +90,7 @@ export default function WhyCaresmart() {
             <p className="text-gray-500 text-lg leading-relaxed mb-10">
               We make case management simple, personal, and effective — with dedicated
               coordinators, proven processes, and a genuine commitment to improving every
-              client's quality of life.
+              client&apos;s quality of life.
             </p>
             <Button href="/careers">We Are Hiring</Button>
           </FadeUp>

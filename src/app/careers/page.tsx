@@ -135,7 +135,7 @@ export default function Careers() {
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-5">Why Work With Us?</h2>
             <p className="text-gray-500 text-lg leading-relaxed max-w-2xl">
-              At Caresmart, we are passionate about improving lives through compassionate, coordinated care. We're always looking for dedicated professionals who share our commitment to supporting Georgia's elderly and disabled populations.
+              At Caresmart, we are passionate about improving lives through compassionate, coordinated care. We&apos;re always looking for dedicated professionals who share our commitment to supporting Georgia&apos;s elderly and disabled populations.
             </p>
           </FadeUp>
 

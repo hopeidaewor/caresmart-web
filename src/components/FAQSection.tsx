@@ -48,7 +48,7 @@ export default function FAQSection() {
             Frequently Asked Questions
           </h2>
           <p className="text-gray-500 text-lg leading-relaxed">
-            Have questions about case management or our services? We've answered the most common ones below.
+            Have questions about case management or our services? We&apos;ve answered the most common ones below.
           </p>
         </FadeUp>
 

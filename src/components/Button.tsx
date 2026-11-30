@@ -3,7 +3,7 @@ import Link from "next/link";
 
 interface ButtonProps {
   children: ReactNode;
-  variant?: "primary";
+  variant?: "primary" | "secondary";
   size?: "sm" | "md" | "lg";
   className?: string;
   href?: string;
@@ -45,7 +45,12 @@ export default function Button({
   const baseStyles =
     "group font-semibold rounded-full inline-flex items-center justify-center gap-2 tracking-wide transition-colors duration-300 disabled:opacity-50";
 
-  const variantClass = "bg-[#1C93D1] hover:bg-[#8EDD8E] text-white shadow-sm";
+  const variantClasses = {
+    primary: "bg-[#1C93D1] hover:bg-[#8EDD8E] text-white shadow-sm",
+    secondary: "bg-white text-[#1C93D1] border border-[#1C93D1] hover:bg-[#EBF6FD]",
+  };
+
+  const variantClass = variantClasses[variant] ?? variantClasses.primary;
 
   const sizes = {
     sm: "px-5 py-2 text-sm",

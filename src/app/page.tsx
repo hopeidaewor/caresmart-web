@@ -112,7 +112,7 @@ export default function Home() {
         <FadeUp>
           <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center gap-4">
             <span className="text-gray-700 font-semibold text-base whitespace-nowrap shrink-0 border-r border-gray-300 pr-5">
-              Serving Georgia's Counties
+              Serving Georgia&apos;s Counties
             </span>
             <div className="flex flex-wrap gap-x-5 gap-y-2">
               {counties.map((county) => (
