@@ -144,9 +144,6 @@ export default function About() {
             {values.map((v, i) => (
               <FadeUp key={v.title} delay={i * 100}>
                 <div className="rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow duration-300 h-full border border-gray-100">
-                  <span className="text-2xl font-bold mb-3 block" style={{ color: v.color }}>
-                    {v.number}
-                  </span>
                   <h3 className="text-2xl font-bold mb-3" style={{ color: v.color }}>{v.title}</h3>
                   <p className="text-gray-500 text-sm leading-relaxed">{v.description}</p>
                 </div>
