@@ -47,7 +47,7 @@ export default function Button({
 
   const variantClasses = {
     primary: "bg-[#1C93D1] hover:bg-[#8EDD8E] text-white shadow-sm",
-    secondary: "bg-white text-[#1C93D1] border border-[#1C93D1] hover:bg-[#EBF6FD]",
+    secondary: "bg-transparent text-[#1A6640] border border-[#91CFB0] hover:bg-[#8EDD8E]/10",
   };
 
   const variantClass = variantClasses[variant] ?? variantClasses.primary;

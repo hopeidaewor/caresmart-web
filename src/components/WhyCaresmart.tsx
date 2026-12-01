@@ -8,14 +8,14 @@ const slides = [
   {
     // Home health nurse with elderly patient at home
     image: "https://images.unsplash.com/photo-1584515933487-779824d29309?w=800&q=80",
-    text: "In 2024, Caresmart served over 2,500 individuals and families across Georgia.",
+    text: "Since 2023, Caresmart has served over 500 individuals and families across Georgia.",
     overlayBg: "#8EDD8E",
     overlayText: "text-gray-900",
   },
   {
     // Care coordinator reviewing plan with patient
     image: "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&q=80",
-    text: "Over 95% of our clients report improved care outcomes and overall satisfaction.",
+    text: "Our clients consistently report improved care outcomes and overall satisfaction.",
     overlayBg: "#ffffff",
     overlayText: "text-gray-900",
   },
@@ -35,9 +35,9 @@ const features = [
       "Our certified case managers bring years of experience helping clients navigate complex care systems.",
   },
   {
-    title: "Personalised Plans",
+    title: "Personalized Plans",
     description:
-      "Every care plan is built around the individual — their goals, strengths, and unique circumstances.",
+      "Every care plan is built around the individual including their goals, strengths, and unique circumstances.",
   },
   {
     title: "Fast Response",
@@ -57,7 +57,7 @@ const features = [
   {
     title: "Proven Outcomes",
     description:
-      "Our track record speaks for itself — measurable improvements in health outcomes and quality of life.",
+      "Our track record consists of measurable improvements in health outcomes and quality of life.",
   },
 ];
 
@@ -82,14 +82,14 @@ export default function WhyCaresmart() {
           {/* Left */}
           <FadeUp>
             <span className="text-[#1C93D1] font-semibold text-sm uppercase tracking-widest block mb-4">
-              Why Caresmart
+              Work With Us
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-6">
-              Why Thousands Choose Caresmart
+              Why Choose Caresmart?
             </h2>
             <p className="text-gray-500 text-lg leading-relaxed mb-10">
-              We make case management simple, personal, and effective — with dedicated
-              coordinators, proven processes, and a genuine commitment to improving every
+              We make case management simple, personal, and effective. We provide 1:1 dedicated
+              care coordinators, proven processes, and a genuine commitment to improving every
               client&apos;s quality of life.
             </p>
             <Button href="/careers">We Are Hiring</Button>

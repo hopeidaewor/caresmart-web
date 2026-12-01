@@ -14,7 +14,7 @@ export default function Footer() {
               <CaresmartLogo size="small" textColor="white" />
             </div>
             <p className="text-gray-300 text-sm leading-relaxed">
-              We provide Traditional and Enhanced Case Management to Medicaid members enrolled in the CCSP and EDWP programs across Georgia.
+              We provide Personalized Case Management to Medicaid members enrolled in the CCSP and EDWP programs across Georgia.
             </p>
           </div>
 

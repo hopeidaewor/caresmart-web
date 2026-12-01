@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is case management and how can it help me?",
     answer:
-      "Case management is a collaborative process where a dedicated professional helps you navigate healthcare systems, coordinate services, and connect with the right resources. At Caresmart, our case managers work alongside you to assess your needs, develop a personalized care plan, and ensure you receive the support you deserve.",
+      "Case management is process where a dedicated professional helps you navigate Georgia's healthcare systems, coordinate services, and connect with the right resources. At Caresmart, our case managers work alongside you to assess your needs, develop a personalized care plan, and ensure you receive the support you deserve.",
   },
   {
     question: "Who qualifies for Caresmart's services?",

@@ -48,18 +48,6 @@ const services = [
     ),
   },
   {
-    title: "Families and Caregivers",
-    description:
-      "We provide guidance, resources, and emotional support to families and caregivers navigating the challenges of long-term care alongside their loved ones.",
-    cardBg: "#F1F1FF",
-    iconBg: "#4343A2",
-    icon: (
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-      </svg>
-    ),
-  },
-  {
     title: "Community Resources",
     description:
       "We link clients to local programs, support groups, transportation, housing assistance, and other community services that enhance independence and well-being.",
@@ -82,21 +70,27 @@ export default function Home() {
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Left — text */}
           <FadeUp delay={100}>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
-              Seamless coordination,{" "}
-              <span className="block md:inline">Smarter care.</span>
+            <span className="text-[#1C93D1] font-semibold text-sm uppercase tracking-widest block mb-2">
+              GEORGIA CASE MANAGEMENT · EDWP & CCSP
+            </span>
+            <h1 className="text-3xl lg:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight mb-6">
+              <span className="block whitespace-nowrap">Care coordination</span>
+              <span className="block whitespace-nowrap">
+                that feels <span className="text-[#1C93D1]">personal</span>.
+              </span>
             </h1>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-lg">
-              We empower individuals and families across Georgia with expert-driven case management services.
+              Dedicated case managers for Georgia Medicaid members, from referral to care, with one person who knows your case and answers when you call.
             </p>
-            <Button href="/contact">Get Started Today</Button>
+            <Button variant="secondary" arrow={false} className="mr-4">Call (678) 278-8335</Button>{" "}
+            <Button href="/contact">Get started</Button>
           </FadeUp>
 
           {/* Right — hero image */}
           <FadeUp delay={250} className="relative flex items-center justify-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/hero-image.png"
+              src="/hero-image.webp"
               alt="Caresmart care professional with patient"
               className="w-full max-w-[520px]"
             />
@@ -142,7 +136,7 @@ export default function Home() {
           </FadeUp>
 
           {/* Cards — staggered */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
             {services.map((service, i) => (
               <FadeUp key={service.title} delay={i * 100}>
                 <ServiceCard

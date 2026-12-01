@@ -16,7 +16,6 @@ const Icon = ({ d, viewBox = "0 0 24 24" }: { d: string | React.ReactNode; viewB
 const tabs = [
   "Case Management",
   "Assessment Services",
-  "Families & Caregivers",
   "Community Resources",
 ];
 
@@ -47,25 +46,20 @@ const services: Record<string, { title: string; description: string; icon: React
       icon: <Icon d={<><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></>} />,
     },
     {
-      title: "Client Advocacy",
-      description:
-        "We serve as a dedicated healthcare liaison — supporting members through appeals, navigating service denials or reductions, and protecting their rights.",
-      icon: <Icon d={<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></>} />,
-    },
-    {
       title: "Discharge Planning",
       description:
         "We coordinate smooth transitions for hospital discharges, relocations, and major life changes to ensure uninterrupted access to care.",
       icon: <Icon d={<><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></>} />,
     },
+        {
+      title: "Appeals & Advocacy",
+      description:
+        "We support families through the Medicaid appeals process when services are denied or reduced, ensuring their rights and needs are heard and respected.",
+      icon: <Icon d={<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></>} />,
+    },
   ],
   "Assessment Services": [
-    {
-      title: "Biopsychosocial Assessment",
-      description:
-        "Holistic evaluations covering physical health, mental wellbeing, social environment, and functional capacity to build a complete picture of each client.",
-      icon: <Icon d={<><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></>} />,
-    },
+
     {
       title: "Functional Assessment",
       description:
@@ -97,45 +91,14 @@ const services: Record<string, { title: string; description: string; icon: React
       icon: <Icon d={<><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></>} />,
     },
   ],
-  "Families & Caregivers": [
-    {
-      title: "Caregiver Education",
-      description:
-        "We equip family members and informal caregivers with the knowledge and practical skills needed to provide safe, confident support at home.",
-      icon: <Icon d={<><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></>} />,
-    },
-    {
-      title: "Family Coordination",
-      description:
-        "We facilitate open communication between family members and care teams, keeping everyone aligned and informed on the care plan and progress.",
-      icon: <Icon d={<><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></>} />,
-    },
-    {
+  
+  "Community Resources": [
+       {
       title: "Respite Care Referrals",
       description:
         "We connect caregivers with short-term relief services so they can rest, recover, and sustain their own wellbeing while their loved one is cared for.",
       icon: <Icon d={<><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></>} />,
     },
-    {
-      title: "Emotional Support & Guidance",
-      description:
-        "We offer compassionate guidance to families navigating the emotional weight of caregiving, connecting them to counseling and peer support resources.",
-      icon: <Icon d={<><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></>} />,
-    },
-    {
-      title: "Appeals & Advocacy",
-      description:
-        "We support families through the Medicaid appeals process when services are denied or reduced, ensuring their rights and needs are heard and respected.",
-      icon: <Icon d={<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></>} />,
-    },
-    {
-      title: "Caregiver Resource Linkage",
-      description:
-        "We connect families to local support groups, financial assistance programs, and community organizations to lighten the load of caregiving.",
-      icon: <Icon d={<><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></>} />,
-    },
-  ],
-  "Community Resources": [
     {
       title: "Adult Day Health",
       description:
@@ -159,12 +122,6 @@ const services: Record<string, { title: string; description: string; icon: React
       description:
         "We help clients access personal emergency response systems and 24/7 crisis support lines, ensuring immediate help is always within reach.",
       icon: <Icon d={<><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></>} />,
-    },
-    {
-      title: "Medical Transportation",
-      description:
-        "We arrange reliable, Medicaid-covered transportation so clients can attend medical appointments, treatments, and health-related activities.",
-      icon: <Icon d={<><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></>} />,
     },
     {
       title: "Durable Medical Equipment",
@@ -288,7 +245,7 @@ export default function Services() {
               Get Started
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-5">
-              Ready to Get the Support You Deserve?
+              Ready to Get the Support You Need?
             </h2>
             <p className="text-gray-500 text-lg mb-8 leading-relaxed">
               Contact us today to learn how Caresmart can help you or your loved one access the care and community services available through the EDWP program.

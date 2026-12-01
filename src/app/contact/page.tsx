@@ -1,3 +1,4 @@
+import Button from "@/components/Button";
 import FadeUp from "@/components/FadeUp";
 import Link from "next/link";
 
@@ -85,16 +86,19 @@ export default function Contact() {
               <span>/</span>
               <span className="text-gray-600">Contact</span>
             </p>
-            <h1 className="text-4xl md:text-5xl font-bold leading-tight">
-              <span style={{ color: "#1C93D1" }}>Connect</span>{" "}
-              <span className="text-gray-900">with us</span>
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight text-gray-900">
+              Not sure if you&apos;re{" "}
+              <span className="text-[#1C93D1]">eligible</span> for care?
             </h1>
           </FadeUp>
 
           {/* Right — subtitle */}
-          <FadeUp delay={150} className="flex-1 flex flex-col items-start md:items-end gap-6">
-            <p className="text-gray-500 text-base leading-relaxed max-w-sm md:text-right">
-              Our dedicated team is here to assist you with any questions, referrals, or feedback you may have.
+          <FadeUp delay={150} className="flex-1 flex flex-col items-start gap-6">
+            <p className="text-gray-500 text-lg md:text-xl leading-relaxed max-w-lg">
+              The rules and paperwork can be confusing. You don't have to sort it out alone. 
+             </p>
+             <p className="text-gray-500 text-lg md:text-xl leading-relaxed max-w-lg">
+              Reach out and we&apos;ll help you figure out where you stand, whether it&apos;s for yourself, a family member, or a client you&apos;re referring.
             </p>
           </FadeUp>
         </div>
@@ -124,6 +128,20 @@ export default function Contact() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* ── Eligibility Check CTA ── */}
+      <section className="px-4 pb-16 bg-white">
+        <FadeUp className="max-w-6xl mx-auto rounded-[2rem] border-2 border-dashed border-[#B7DCCD] px-8 py-8 md:px-10">
+          <p className="text-gray-600 text-lg md:text-xl mb-4">
+            Want a quick answer first?{" "}
+            <strong className="text-gray-900">Take the EDWP & CCSP eligibility check</strong>
+            {" "}— it takes about two minutes.
+          </p>
+          <Button href="https://hssgaprod.wellsky.com/assessments/?WebIntake=2CBCF6CD-9412-4839-8EF8-5864FA6BA0F9">
+            Check eligibility
+          </Button>
+        </FadeUp>
       </section>
 
       {/* ── Block 2: Quick Links ── */}

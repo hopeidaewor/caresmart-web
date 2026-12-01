@@ -16,26 +16,26 @@ export const metadata: Metadata = {
 };
 
 const stats = [
-  { target: 12, suffix: "+", label: "Georgia Counties Served", formatWithCommas: false },
-  { target: 2500, suffix: "+", label: "Individuals & Families Helped", formatWithCommas: true },
+  { target: 10, suffix: "+", label: "Georgia Counties Served", formatWithCommas: false },
+  { target: 500, suffix: "+", label: "Individuals & Families Helped", formatWithCommas: true },
   { target: 15, suffix: "+", label: "Years of Combined Experience", formatWithCommas: false },
 ];
 
 const values = [
   {
-    number: "01",
+   /* number: "01",*/
     title: "Accountability",
     description: "We take ownership of outcomes and follow through on every commitment — to our clients, our partners, and the communities we serve.",
     color: "#1C93D1",
   },
   {
-    number: "02",
+  /* number: "01",*/
     title: "Community",
     description: "We are deeply rooted in Georgia's communities and committed to bridging the gaps that prevent individuals from accessing the care they deserve.",
     color: "#1A6640",
   },
   {
-    number: "03",
+   /* number: "01",*/
     title: "Excellence",
     description: "We hold ourselves to the highest professional standards — delivering thorough, accurate, and effective case management every time.",
     color: "#4343A2",
@@ -44,24 +44,14 @@ const values = [
 
 const team = [
   {
-    name: "Deidre Johnson",
-    role: "Founder & CEO",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80",
+    name: "Longkaam Bless",
+    role: "Director & Case Management Lead",
+    image: "/team-deidre.jpg",
   },
   {
-    name: "Marcus Webb",
-    role: "Director of Case Management",
-    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80",
-  },
-  {
-    name: "Tanya Osei",
-    role: "Community Outreach Manager",
-    image: "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=600&q=80",
-  },
-  {
-    name: "Priya Nair",
-    role: "Lead Care Coordinator",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80",
+    name: "Paula Ayonote",
+    role: "Customer Relations Manager",
+    image: "/team-marcus.png",
   },
 ];
 
@@ -70,7 +60,7 @@ export default function About() {
     <>
       <HeroSection
         title="About Caresmart"
-        subtitle="Dedicated to improving lives through intelligent case management."
+        subtitle="Dedicated to improving lives through personalized case management."
         breadcrumb="About"
       />
 
@@ -177,7 +167,7 @@ export default function About() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Meet the Team</h2>
           </FadeUp>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mx-auto grid max-w-xl grid-cols-1 gap-6 sm:grid-cols-2">
             {team.map((member, i) => (
               <FadeUp key={member.name} delay={i * 100}>
                 <div className="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg transition-shadow duration-300 overflow-hidden">
@@ -186,7 +176,9 @@ export default function About() {
                     src={member.image}
                     alt={member.name}
                     loading="lazy"
-                  className="w-full h-64 object-cover object-top"
+                    width={768}
+                    height={768}
+                    className="block aspect-square w-full object-cover object-top"
                   />
                   <div className="p-5">
                     <p className="font-bold text-gray-900 text-base">{member.name}</p>
