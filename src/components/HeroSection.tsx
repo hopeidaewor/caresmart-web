@@ -33,7 +33,7 @@ export default function HeroSection({ title, subtitle, breadcrumb }: HeroSection
       <div className="relative max-w-4xl mx-auto text-center">
         {/* Breadcrumb */}
         <FadeUp delay={0}>
-          <div className="flex items-center justify-center gap-2 text-sm text-gray-400 mb-6 font-medium">
+          <div className="inline-flex items-center justify-center gap-2 rounded-full border border-[#B7DCCD] bg-[#EDF7F6] px-4 py-2 text-sm text-gray-500 mb-6 font-medium">
             <Link href="/" className="hover:text-[#1C93D1] transition-colors">
               Home
             </Link>

@@ -45,12 +45,12 @@ const values = [
 const team = [
   {
     name: "Longkaam Bless",
-    role: "Director & Case Management Lead",
+    role: "Managing Director",
     image: "/team-deidre.jpg",
   },
   {
     name: "Paula Ayonote",
-    role: "Customer Relations Manager",
+    role: "Program Director",
     image: "/team-marcus.png",
   },
 ];

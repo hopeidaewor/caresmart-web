@@ -39,12 +39,15 @@ const contactCards = [
   {
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+        <path d="M6 9V3h9l3 3v3"/>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+        <path d="M6 14h12v7H6z"/>
+        <path d="M9 17h6"/>
       </svg>
     ),
-    label: "Hours",
-    value: "Monday – Friday",
-    sub: "9:00 AM – 5:00 PM",
+    label: "Fax",
+    value: "(678)726-1040",
+    sub: "Available 24/7",
     href: null,
   },
 ];
@@ -81,7 +84,7 @@ export default function Contact() {
         >
           {/* Left — heading */}
           <FadeUp delay={0} className="flex-1">
-            <p className="text-sm text-gray-400 font-medium mb-4 flex items-center gap-2">
+            <p className="inline-flex items-center gap-2 rounded-full border border-[#B7DCCD] bg-[#EDF7F6] px-4 py-2 text-sm text-gray-500 font-medium mb-4">
               <Link href="/" className="hover:text-[#1C93D1] transition-colors">Home</Link>
               <span>/</span>
               <span className="text-gray-600">Contact</span>
@@ -120,9 +123,11 @@ export default function Contact() {
                       {card.value}
                     </a>
                   ) : (
-                    <p className="font-semibold text-gray-900 leading-snug text-sm">{card.value}</p>
+                    <p className={`font-semibold leading-snug text-sm ${card.label === "Fax" ? "text-[#1C93D1]" : "text-gray-900"}`}>
+                      {card.value}
+                    </p>
                   )}
-                  <p className="text-gray-500 text-sm mt-0.5">{card.sub}</p>
+                  {card.sub && <p className="text-gray-500 text-sm mt-0.5">{card.sub}</p>}
                 </div>
               </FadeUp>
             ))}

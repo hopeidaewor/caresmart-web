@@ -78,6 +78,10 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <span className="block text-gray-400 text-xs uppercase tracking-wide mb-0.5">Fax</span>
+                (678)726-1040
+              </li>
+              <li>
                 <span className="block text-gray-400 text-xs uppercase tracking-wide mb-0.5">Address</span>
                 2310 Parklake Dr, Ste 550<br />
                 Atlanta, GA 30345
